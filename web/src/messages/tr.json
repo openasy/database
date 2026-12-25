@@ -11,6 +11,8 @@
     "members": "Üyeler",
     "signIn": "Oturum açma",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap",
     "instance": "Sunucu",
     "loading": "Yükleniyor",
@@ -266,6 +268,14 @@
     "signin": {
       "title": "Oturum açma",
       "description": "OpenAsy Identity, Keycloak ya da Microsoft Entra ID gibi kimlik sağlayıcılar ve hangi gruplarının hangi rolü verdiği."
+    },
+    "audit-log": {
+      "title": "Denetim kaydı",
+      "description": "Kim ne yaptı ve ne reddedildi."
+    },
+    "backups": {
+      "title": "Yedekler",
+      "description": "Bu ürünün veritabanı kopyaları ve geri yükleme."
     },
     "tokens": {
       "title": "API anahtarları",
